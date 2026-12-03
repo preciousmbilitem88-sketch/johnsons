@@ -1,543 +1,116 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Practice Site</title>
-  <style>
-  body {
-    font-family: Arial, sans-serif;
-    background: #f4f6fb;
-    color: #1b1f2a;
-    max-width: 640px;
-    margin: 0 auto;
-    padding: 16px;
-    line-height: 1.5;
-  }
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Élan Bistro</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="container">
+            <a href="#" class="logo">
+                <img src="logo.jfif.jfif" alt="Élan Bistro logo">
+                <span>Élan Bistro</span>
+            </a>
+            <nav>
+                <ul class="navigation">
+                    <li class="list-item"><a href="#">Home</a></li>
+                    <li class="list-item"><a href="#">Menu</a></li>
+                    <li class="list-item"><a href="#">Reservations</a></li>
+                    <li class="list-item"><a href="#">Support</a></li>
+                </ul>
+            </nav>
+                <div class="header-right">
+                    <div class="account">
+                      <button class="account-btn" id="accountBtn">👤</button>
+                      <div class="dropdown" id="dropdown"
+                         <a href="#location">Location</a>
+                         <a href="#cart">Cart</a>
+                      </div>
+                    </div>
+                </div>
+            </header>
+    <section class="hero container">
+        <div class="hero-text">
+            <p class="tagline">GOOD FOOD,GREAT TASTE.</p>
+            <h1>Élan Bistro</h1>
+            <p class="sub">A delightful blend of local and intercontinental dishes made  with love.</p>
+            <a href="#menu" class="hero-btn">Explore Our Menu</a>
+        </div>
 
-  h1 {
-    font-size: 1.5rem;
-    text-align: center;
-  }
+    </section>
+        <section class="categories container" id="menu">
+            <div class="card">
+                <img src="starters.jfif.jfif" alt="starters">
+                <h3>starters</h3>
+                <p>Light bites to increase your appetite.</p>
+                <a href="#" class="card-btn">View Starters</a>
+            </div>
+            <div class="card">
+                <img src="maincourse.jfif.jfif" alt="main course meals">
+                <h3>Main Course meals</h3>
+                <p>Hearty meals, unforgettable taste.</p>
+                <a href="#" class="card-btn">View Main Course</a>
+            </div>
+            <div class="card">
+                <img src="protein.jfif.jfif" alt="Tasty Proteins">
+                <h3>Proteins</h3>
+                <p>Healthy proteins made with love.</p>
+                <a href="#" class="card-btn">View Proteins</a>
+            </div>
+            <div class="card card-span">
+                <img src="drinks.jfif.jfif" alt="drinks">
+                <h3>Drinks</h3>
+                <p>Cool sips,unforgttable vibes</p>
+                <a href="#" class="card-btn">View Drinks</a>
+            </div>
+            <div class="card card-span">
+                <img src="desserts.jfif.jfif" alt="desserts">
+                <h3>Desserts</h3>
+                <p>A sweet ending.</p>
+                <a href="#" class="card-btn">View Desserts</a>
+            </div>
+        </section>
+        <section class="info-section container">
+            <div>
+              <h2>Elevate your experience with exciting tabletop games.</h2>
+              <p>Whether youre enjoying yoour meal or waiting for our order,
+                our games are here to add extra dose of fun  to your visit.
+                Gather your friends,roll the dice and  create lasting memories.
+              </p>
+            <img src="boardgames.jfif.jfif" alt="tabletop games">
+            </div>
 
-  button {
-    font-size: 1rem;
-    padding: 12px;
-    margin: 6px 0;
-    border: 1px solid #c9cfdd;
-    border-radius: 10px;
-    background: white;
-    cursor: pointer;
-  }
+            <div>
+              <h2>Paint, Sip & Celebrate</h2>
+              <p>Looking to host a fun and creative group event?
+                Whether it's a birthday, a casual hangout or a night out with friends,
+                our paint and sip sessions are a perfect blend of art and entertainment.</p>
+            <img src="paintandsip.jfif.jfif" alt="Paimt and sip session">  
+            </div>
+        </section>
 
-  button:hover {
-    background: #e8edff;
-  }
+        <footer>
+            <div class="footer">
+                    <div class="footer- col">
+                    <h4>Contact</h4>
+                    <p>📸Élan Bistro</p>
+                    <p>elanbistro@gmail.com</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Location</h4>
+                    <p>30 stadium road,Inside Atrium Event Center</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Opening Hours</h4>
+                    <p>Mon-Fri:9.00AM-9:00PM</p>
+                    <p>Sat-Sun:10:00AM-9:30PM</p>
+                </div>
+            </div>
+            <p class="footer-text">&copy; Made with love to fill your hunger.</p>
+        </footer>
 
-  .tabs {
-    display: flex;
-    gap: 8px;
-  }
-
-  .tabs button {
-    flex: 1;
-    background: #2f5bea;
-    color: white;
-    border: none;
-  }
-
-  .tabs button:hover {
-    background: #1f45c4;
-  }
-
-  #app button {
-    display: block;
-    width: 100%;
-    text-align: left;
-  }
-
-  #app, #notes {
-    background: white;
-    border-radius: 12px;
-    padding: 16px;
-    margin-top: 12px;
-  }
-
-  h2 {
-    font-size: 1.2rem;
-  }
-
-  h3 {
-    color: #2f5bea;
-    margin-bottom: 4px;
-  }
-</style>
-</head>
-<body>
-  <h1>My Practice Site</h1>
-  <p>Pharmaceutical kinetics and drug stability.</p>
-
-<div class="tabs">
-  <button onclick="showTab('quiz')">Practice Quiz</button>
-  <button onclick="showTab('notes')">Study Notes</button>
-</div>
-
-<div id="notes" style="display:none">
-
-  <h2>Summary 1: Chemical Kinetics</h2>
-
-  <h3>What it is</h3>
-  <p>Chemical kinetics is the branch of physical chemistry that studies how fast reactions happen, what affects the speed, and the mechanism (the steps) by which they occur. In pharmacy, it helps us make stable drugs and give proper storage advice.</p>
-  <p><b>Factors affecting rate:</b> concentration, temperature, pressure (gases), surface area (solids), catalysts, nature of the reactants, and the solvent.</p>
-
-  <h3>Rate of reaction</h3>
-  <ul>
-    <li>Rate = −dC/dt, negative for reactants because their concentration falls with time.</li>
-    <li>For aA + bB → products: Rate = −(1/a) d[A]/dt = −(1/b) d[B]/dt = k[A]<sup>a</sup>[B]<sup>b</sup>. k is the rate constant.</li>
-    <li>Each substance changes at a rate matched to its coefficient. Example: if d[A₂]/dt = −0.750 M/min in A₂ + 3B₂ → 2AB₃, then d[B₂]/dt = −2.25 M/min.</li>
-  </ul>
-
-  <h3>Order vs molecularity</h3>
-  <ul>
-    <li><b>Order:</b> the sum of the exponents in the rate equation. It is found by experiment and can be zero, whole or fractional. It cannot be read from the balanced equation.</li>
-    <li><b>Molecularity:</b> the number of species colliding in the rate-determining step. It is theoretical and always a whole number. Unimolecular: cis-lactic acid → trans-lactic acid. Bimolecular: H₂ + I₂ → 2HI. Trimolecular reactions are rare.</li>
-    <li>Ethyl acetate + NaOH is first order in each, so second order overall.</li>
-    <li><b>Pseudo-first-order:</b> when one reactant is in huge excess (for example the solvent), its concentration stays constant, so the reaction behaves like first order. Example: acetic anhydride with a large excess of ethyl alcohol.</li>
-  </ul>
-
-  <h3>The three orders at a glance</h3>
-  <ul>
-    <li><b>Zero order:</b> rate does not depend on concentration. C = C₀ − k₀t. Half-life t½ = C₀/2k₀. Unit of k: concentration/time. Used in controlled-release systems, suspensions and saturable metabolism (e.g. phenytoin).</li>
-    <li><b>First order:</b> ln C = ln C₀ − kt, or k = (2.303/t) log(C₀/C). Half-life t½ = 0.693/k, independent of the starting concentration. Unit of k: time⁻¹. Describes most drug elimination and degradation in solution.</li>
-    <li><b>Second order:</b> 1/[A] = kt + 1/[A]₀. Half-life t½ = 1/(k[A]₀). Unit of k: L mol⁻¹ s⁻¹. Rare in degradation, but seen in drug-drug interactions.</li>
-  </ul>
-
-  <h3>How to solve her first-order questions</h3>
-  <p>% completion → % remaining → t = ln(100 ÷ % remaining) ÷ k. If the slope of ln[A] vs t is given, k is the slope without the minus sign. If the question gives the half-life, use k = 0.693/t½.</p>
-
-
-  <h2>Summary 2: Drug Stability</h2>
-
-  <h3>Why it matters</h3>
-  <p>Stability testing shows how the quality of a drug changes with time, temperature, humidity and light, and sets the shelf life and storage conditions.</p>
-
-  <h3>Shelf life (t₉₀)</h3>
-  <p>Shelf life is the time the product keeps at least 90% of its labelled potency. Zero order: t₉₀ = 0.1C₀/k₀. First order: t₉₀ = 0.105/k.</p>
-
-  <h3>Factors affecting liquid dosage forms</h3>
-  <ul>
-    <li><b>pH:</b> formulate at the pH of maximum stability using buffers. H⁺ and OH⁻ catalyse hydrolysis (specific acid-base catalysis), and buffer components can also catalyse it (general acid-base catalysis).</li>
-    <li><b>Temperature:</b> more collisions mean a faster reaction, roughly 2 to 3 times faster for each 10° rise. Arrhenius: k = Ae<sup>−Ea/RT</sup>, or log k = log A − (Ea/2.303R)(1/T). Ea is the energy barrier. Unstable products (penicillin, insulin, oxytocin, vasopressin) must be stored cool.</li>
-    <li><b>Medium:</b> the solvent, ionic strength and dielectric constant affect the rate.</li>
-    <li><b>Oxygen:</b> replace it with nitrogen or CO₂, add antioxidants, and keep drugs away from heavy metals (iron, cobalt, nickel).</li>
-    <li><b>Light:</b> store in amber glass (it excludes light below 470 nm) and in the dark.</li>
-  </ul>
-
-  <h3>Factors affecting solid dosage forms</h3>
-  <ul>
-    <li><b>Moisture:</b> water-soluble drugs dissolve in a moisture layer, so choose packaging that excludes moisture.</li>
-    <li><b>Excipients:</b> starch and povidone add water. Stearate salts can cause base-catalysed hydrolysis. Polyethylene glycols in suppository bases can degrade aspirin.</li>
-    <li><b>Temperature:</b> Arrhenius can fail if the dosage form melts (suppositories) or a polymorphic form changes.</li>
-    <li><b>Light and oxygen:</b> same precautions as liquids, and keep products dry.</li>
-  </ul>
-
-  <h3>Stability testing</h3>
-  <ul>
-    <li>Long-term: 25°C/60% RH for room-temperature products. Refrigerator: 5°C. Freezer: −20°C.</li>
-    <li>Accelerated: 40°C/75% RH for 6 months, used to predict shelf life faster. Results are not always predictive of physical changes and potency.</li>
-    <li>If the packaging changes, stability testing must be repeated in the new packaging.</li>
-  </ul>
-
-  <h3>Degradation pathways</h3>
-  <ul>
-    <li><b>Hydrolysis:</b> drugs with ester, amide, lactam, imide or carbamate groups. Catalysed by H⁺ or OH⁻.</li>
-    <li><b>Oxidation:</b> steroids, polyunsaturated fatty acids, phenothiazines, simvastatin and polyene antibiotics. Autooxidation is a chain process: initiation, propagation, termination.</li>
-    <li><b>Isomerisation:</b> adrenaline (racemisation), tetracyclines (epimerisation), cephalosporins, and vitamin A (cis-trans). Isomers are often less active.</li>
-    <li><b>Photodecomposition:</b> phenothiazines, hydrocortisone, prednisolone, riboflavin, ascorbic acid and folic acid. Protect with coloured glass and darkness.</li>
-    <li><b>Polymerisation:</b> identical molecules combine into a complex molecule, e.g. ampicillin sodium in solution and formaldehyde.</li>
-  </ul>
-
-</div>
-  <div id="app"></div>
-
-  <script>
-const questions = [
-  {
-    q: "A zero-order drug has k = 5 mg/L·hr and C₀ = 50 mg/L. How long to reach 20 mg/L?",
-    options: ["6 hours", "4 hours", "10 hours", "14 hours"],
-    answer: 0,
-    explanation: "Zero order: t = (C₀ − C)/k = (50 − 20)/5 = 6 hours."
-  },
-  {
-    q: "A first-order drug has a half-life of 6 hours. What is k?",
-    options: ["0.116 hr⁻¹", "0.0116 hr⁻¹", "4.16 hr⁻¹", "0.693 hr⁻¹"],
-    answer: 0,
-    explanation: "k = 0.693/t½ = 0.693/6 = 0.116 hr⁻¹."
-  }
-    ,
-  {
-    q: "A first-order reaction has slope −4.20×10⁻³ s⁻¹ on a ln[A] vs t plot. How long to reach 90% completion?",
-    options: ["548 s", "274 s", "1096 s", "0.548 s"],
-    answer: 0,
-    explanation: "k = 4.20×10⁻³ (drop the minus). 10% left: t = ln(100/10)/k = 2.303/0.0042 = 548 s."
-  },
-  {
-    q: "A first-order reaction has k = 2.50×10⁻² s⁻¹. How long for 60% of the reactant to be used up?",
-    options: ["36.7 s", "20.0 s", "55.0 s", "91.6 s"],
-    answer: 0,
-    explanation: "40% left: t = ln(100/40)/0.025 = 0.916/0.025 = 36.7 s."
-  },
-  {
-    q: "ln[A] vs t has slope −1.15×10⁻² s⁻¹ (first order), [A]₀ = 0.0500 M. How long for [A] to drop to 0.0100 M?",
-    options: ["140 s", "70 s", "280 s", "35 s"],
-    answer: 0,
-    explanation: "t = ln(0.0500/0.0100)/k = ln 5/0.0115 = 1.609/0.0115 = 140 s."
-  },
-  {
-    q: "A first-order reaction has k = 5.0×10⁻³ s⁻¹. How long to reach 99% completion?",
-    options: ["921 s", "460 s", "1842 s", "92 s"],
-    answer: 0,
-    explanation: "1% left: t = ln(100)/k = 4.605/0.005 = 921 s."
-  },
-  {
-    q: "A first-order reaction has t½ = 120 s. What is k, and how long for 87.5% completion?",
-    options: ["k = 5.78×10⁻³ s⁻¹, t = 360 s", "k = 5.78×10⁻³ s⁻¹, t = 240 s", "k = 0.173 s⁻¹, t = 360 s", "k = 0.173 s⁻¹, t = 240 s"],
-    answer: 0,
-    explanation: "k = 0.693/120 = 5.78×10⁻³ s⁻¹. 87.5% complete leaves 12.5%, which is 3 half-lives: 3 × 120 = 360 s."
-  },
-  {
-    q: "A drug degrades by zero order, k = 2 mg/L·hr. Initial concentration is 20 mg/L. How long to reach 8 mg/L?",
-    options: ["6 hours", "4 hours", "8 hours", "10 hours"],
-    answer: 0,
-    explanation: "t = (C₀ − C)/k = (20 − 8)/2 = 6 hours."
-  },
-  {
-    q: "A drug follows first order with k = 0.231 hr⁻¹. What is its half-life?",
-    options: ["3 hr", "1 hr", "2 hr", "4 hr"],
-    answer: 0,
-    explanation: "t½ = 0.693/k = 0.693/0.231 = 3 hr."
-  },
-  {
-    q: "A first-order reaction has a half-life of 2 hours. How long for the concentration to fall to 12.5% of its original value?",
-    options: ["6 hours", "2 hours", "4 hours", "8 hours"],
-    answer: 0,
-    explanation: "12.5% is 3 half-lives (50 → 25 → 12.5): 3 × 2 = 6 hours."
-  },
-  {
-    q: "A zero-order reaction has C₀ = 100 mg/mL and k₀ = 4 mg/mL·hr. What is the half-life?",
-    options: ["12.5 hours", "25 hours", "6.25 hours", "50 hours"],
-    answer: 0,
-    explanation: "Zero-order t½ = C₀/2k₀ = 100/(2 × 4) = 12.5 hours."
-  },
-  {
-    q: "First-order, t½ = 5 hours. How long until 25% of the drug remains?",
-    options: ["10 hours", "5 hours", "15 hours", "20 hours"],
-    answer: 0,
-    explanation: "100% → 50% → 25% is 2 half-lives: 2 × 5 = 10 hours."
-  },
-  {
-    q: "First-order, k = 0.0105 day⁻¹. What is the shelf life (t₉₀)?",
-    options: ["10 days", "100 days", "1 day", "66 days"],
-    answer: 0,
-    explanation: "t₉₀ = 0.105/k = 0.105/0.0105 = 10 days."
-  },
-  {
-    q: "100 mg of a drug degrades by first order, k = 0.1 hr⁻¹. How much remains after 5 hours?",
-    options: ["60.7 mg", "50.0 mg", "39.3 mg", "36.8 mg"],
-    answer: 0,
-    explanation: "C = C₀e^(−kt) = 100 × e^(−0.5) = 60.7 mg."
-  },
-  {
-    q: "First order, k = 3.00×10⁻³ s⁻¹. How long to reach 75% completion?",
-    options: ["462 s", "231 s", "924 s", "1537 s"],
-    answer: 0,
-    explanation: "25% left: t = ln(100/25)/k = ln 4/0.003 = 1.386/0.003 = 462 s."
-  },
-  {
-    q: "Rate = k[A]². If [A] is doubled, the rate is multiplied by:",
-    options: ["4", "2", "1", "8"],
-    answer: 0,
-    explanation: "Rate depends on [A]², so (2)² = 4."
-  },
-  {
-    q: "Which statement about order and molecularity is correct?",
-    options: [
-      "Order can be zero or fractional, molecularity is always a whole number",
-      "Both are always whole numbers",
-      "Order is theoretical, molecularity is experimental",
-      "Molecularity can be zero"
-    ],
-    answer: 0,
-    explanation: "Order is found by experiment and may be 0, whole or fractional. Molecularity is theoretical and always a whole number."
-  },
-  {
-    q: "The half-life of a first-order reaction:",
-    options: [
-      "Is independent of the initial concentration",
-      "Increases with initial concentration",
-      "Decreases with initial concentration",
-      "Is zero"
-    ],
-    answer: 0,
-    explanation: "t½ = 0.693/k, so it stays constant at a given temperature."
-  },
-  {
-    q: "Shelf life (t₉₀) is the time the product keeps at least:",
-    options: ["90% of its labelled potency", "50% of its potency", "10% of its potency", "99.9% of its potency"],
-    answer: 0,
-    explanation: "Zero order: t₉₀ = 0.1C₀/k₀. First order: t₉₀ = 0.105/k."
-  },
-  {
-    q: "Photolabile drugs should be stored in:",
-    options: ["Amber glass containers, in the dark", "Clear glass in sunlight", "Open dishes", "Plastic bags only"],
-    answer: 0,
-    explanation: "Amber glass excludes light of wavelength below 470 nm."
-  },
-  {
-    q: "Most drug elimination from the body follows:",
-    options: ["First-order kinetics", "Zero-order kinetics", "Third-order kinetics", "No kinetics"],
-    answer: 0,
-    explanation: "First order describes most drug elimination and the degradation of many drugs in solution."
-  },
-  {
-    q: "Which is a pharmaceutical example of zero-order kinetics?",
-    options: ["Controlled-release drug delivery", "Most drug elimination", "Drug-drug bimolecular reactions", "Radioactive decay"],
-    answer: 0,
-    explanation: "Zero order appears in controlled-release systems, suspensions dissolving at a constant rate, and saturable metabolism (e.g. phenytoin)."
-  },
-  {
-    q: "Acetic anhydride reacts with a large excess of ethyl alcohol. Kinetically the reaction is:",
-    options: ["Pseudo-first-order", "True third-order", "Zero order", "Second order"],
-    answer: 0,
-    explanation: "The alcohol concentration is essentially constant, so the rate depends only on acetic anhydride: rate = k′[(CH₃CO)₂O]."
-  },
-  {
-    q: "The Arrhenius equation is:",
-    options: ["k = Ae^(−Ea/RT)", "k = A + Ea/RT", "k = Ea/ART", "k = A·R·T"],
-    answer: 0,
-    explanation: "k is the rate constant, A the frequency factor, Ea the activation energy, R the gas constant and T the absolute temperature."
-  },
-  {
-    q: "How is pH-related hydrolysis of a liquid drug minimised?",
-    options: [
-      "Formulate at the pH of maximum stability using buffers",
-      "Add more acid",
-      "Add more base",
-      "Store in sunlight"
-    ],
-    answer: 0,
-    explanation: "Buffers keep the pH where decomposition is slowest."
-  },
-  {
-    q: "Drugs that decompose faster in oxygen can be protected by:",
-    options: [
-      "Replacing oxygen with nitrogen or CO₂ and adding antioxidants",
-      "Adding iron",
-      "Adding cobalt",
-      "Storing at high temperature"
-    ],
-    answer: 0,
-    explanation: "Also avoid heavy metals (iron, cobalt, nickel), which catalyse oxidation, and store at reduced temperature."
-  },
-  {
-    q: "Polyoxyethylene glycols in suppository bases can cause degradation of:",
-    options: ["Aspirin", "Insulin", "Vitamin A", "Simvastatin"],
-    answer: 0,
-    explanation: "Stearate salts (tablet lubricants) can cause base-catalysed hydrolysis, and PEGs can degrade aspirin."
-  },
-  {
-    q: "The accelerated stability condition in the notes is:",
-    options: ["40°C / 75% RH for 6 months", "25°C / 60% RH for 12 months", "5°C for 6 months", "−20°C for 3 months"],
-    answer: 0,
-    explanation: "Accelerated studies use exaggerated storage conditions to speed up degradation."
-  },
-  {
-    q: "Which groups are susceptible to hydrolysis?",
-    options: ["Ester, amide, lactam, imide, carbamate", "Alkane and alkene", "Benzene ring only", "Methyl groups only"],
-    answer: 0,
-    explanation: "Hydrolysis is catalysed by H⁺ (specific acid catalysis) or OH⁻ (specific base catalysis)."
-  },
-  {
-    q: "Racemisation of adrenaline and epimerisation of tetracyclines are examples of:",
-    options: ["Isomerisation", "Polymerisation", "Hydrolysis", "Photolysis"],
-    answer: 0,
-    explanation: "Isomers are often less therapeutically active. Vitamin A undergoes cis-trans isomerisation."
-  },
-  {
-    q: "Zero order, C₀ = 200 mg/L, k₀ = 5 mg/L·hr. What is the shelf life (t₉₀)?",
-    options: ["4 hours", "40 hours", "0.4 hours", "8 hours"],
-    answer: 0,
-    explanation: "Zero-order t₉₀ = 0.1C₀/k₀ = 0.1 × 200/5 = 4 hours."
-  },
-  {
-    q: "First order, t½ = 60 s. How long for 93.75% completion?",
-    options: ["240 s", "180 s", "300 s", "360 s"],
-    answer: 0,
-    explanation: "93.75% complete leaves 6.25%, which is 4 half-lives (50 → 25 → 12.5 → 6.25). 4 × 60 = 240 s."
-  },
-  {
-    q: "Second order, k = 0.50 L/mol·s, [A]₀ = 0.20 M. What is [A] after 10 s?",
-    options: ["0.10 M", "0.050 M", "0.20 M", "0.15 M"],
-    answer: 0,
-    explanation: "1/[A] = kt + 1/[A]₀ = 0.5 × 10 + 5 = 10, so [A] = 0.10 M."
-  },
-  {
-    q: "Second order, k = 0.25 L/mol·s, [A]₀ = 0.40 M. What is the half-life?",
-    options: ["10 s", "2.77 s", "5 s", "20 s"],
-    answer: 0,
-    explanation: "t½ = 1/(k[A]₀) = 1/(0.25 × 0.40) = 10 s."
-  },
-  {
-    q: "For A₂ + 3B₂ → 2AB₃, d[A₂]/dt = −0.750 M/min. What is d[B₂]/dt?",
-    options: ["−2.25 M/min", "−0.250 M/min", "−0.750 M/min", "−1.50 M/min"],
-    answer: 0,
-    explanation: "B₂ is used 3 times as fast as A₂: 3 × (−0.750) = −2.25 M/min."
-  },
-  {
-    q: "Ea = 12,000 cal/mol, R = 1.987 cal/mol·K. By roughly what factor does k increase from 298 K to 308 K?",
-    options: ["1.9", "1.2", "3.9", "9.3"],
-    answer: 0,
-    explanation: "log(k₂/k₁) = (Ea/2.303R)·(T₂ − T₁)/(T₁T₂) = 2622 × 10/91,784 = 0.286. k₂/k₁ = 10^0.286 ≈ 1.9."
-  },
-  {
-    q: "The unit of the second-order rate constant is:",
-    options: ["L mol⁻¹ s⁻¹", "s⁻¹", "mol L⁻¹ s⁻¹", "No unit"],
-    answer: 0,
-    explanation: "Second-order k has units of litre mol⁻¹ sec⁻¹. First order is time⁻¹."
-  },
-  {
-    q: "Cis-lactic acid → trans-lactic acid is an example of a:",
-    options: ["Unimolecular reaction", "Bimolecular reaction", "Trimolecular reaction", "Zero-order reaction only"],
-    answer: 0,
-    explanation: "Only one molecule is involved, so it is unimolecular."
-  },
-  {
-    q: "Which one can be obtained from the balanced equation of a single reaction step?",
-    options: ["Molecularity", "Order", "Rate constant", "Activation energy"],
-    answer: 0,
-    explanation: "Order cannot be taken from the stoichiometric equation. Molecularity can."
-  },
-  {
-    q: "The reaction of ethyl acetate with NaOH is first order in each reactant. Its overall order is:",
-    options: ["Second", "First", "Third", "Zero"],
-    answer: 0,
-    explanation: "Overall order = a + b = 1 + 1 = 2."
-  },
-  {
-    q: "Zero order, C₀ = 0.50 M, k = 0.020 M/min. How long until C = 0.10 M?",
-    options: ["20 min", "25 min", "10 min", "5 min"],
-    answer: 0,
-    explanation: "t = (C₀ − C)/k = (0.50 − 0.10)/0.020 = 20 min."
-  },
-  {
-    q: "A first-order drug has k = 0.0462 hr⁻¹. What is its half-life?",
-    options: ["15 hours", "7.5 hours", "30 hours", "0.032 hours"],
-    answer: 0,
-    explanation: "t½ = 0.693/k = 0.693/0.0462 = 15 hours."
-  },
-  {
-    q: "First-order, k = 2.1×10⁻³ hr⁻¹. What is t₉₀?",
-    options: ["50 hours", "5 hours", "330 hours", "500 hours"],
-    answer: 0,
-    explanation: "t₉₀ = 0.105/k = 0.105/0.0021 = 50 hours."
-  },
-  {
-    q: "A drug degrades by first order with t½ = 6 hours. What is its t₉₀?",
-    options: ["0.91 hours", "6 hours", "9.1 hours", "0.6 hours"],
-    answer: 0,
-    explanation: "k = 0.693/6 = 0.1155 hr⁻¹. t₉₀ = 0.105/0.1155 = 0.91 hours (about 55 min)."
-  },
-  {
-    q: "A ln[A] vs t plot (first order) has slope −2.30×10⁻³ s⁻¹. How long for 80% completion?",
-    options: ["700 s", "350 s", "1000 s", "70 s"],
-    answer: 0,
-    explanation: "k = 2.30×10⁻³ (drop the minus sign). 20% left: t = ln 5/k = 1.609/0.0023 = 700 s."
-  },
-  {
-    q: "First order, k = 1.0×10⁻² s⁻¹, [A]₀ = 0.200 M. How long for [A] to fall to 0.0500 M?",
-    options: ["139 s", "69 s", "278 s", "14 s"],
-    answer: 0,
-    explanation: "t = ln([A]₀/[A])/k = ln 4/0.01 = 1.386/0.01 = 138.6 ≈ 139 s."
-  },
-  {
-    q: "First order, [A]₀ = 0.800 M, k = 0.0200 s⁻¹. What is [A] after 50 s?",
-    options: ["0.294 M", "0.400 M", "0.160 M", "0.588 M"],
-    answer: 0,
-    explanation: "ln[A] = ln[A]₀ − kt = ln 0.8 − 1.0, so [A] = 0.8 × e⁻¹ = 0.294 M."
-  },
-  {
-    q: "A drug is eliminated by first order, k = 0.173 hr⁻¹. How long for 200 mg to fall to 50 mg?",
-    options: ["8 hours", "4 hours", "16 hours", "2 hours"],
-    answer: 0,
-    explanation: "t = ln(200/50)/k = ln 4/0.173 = 1.386/0.173 = 8 hours."
-  },
-  {
-    q: "A plot of log k against 1/T gives a straight line whose slope is:",
-    options: ["−Ea/2.303R", "Ea/R", "log A", "2.303R"],
-    answer: 0,
-    explanation: "log k = log A − (Ea/2.303R)(1/T). The slope is −Ea/2.303R and the intercept is log A."
-  },
-  {
-    q: "Why are penicillin, insulin, oxytocin and vasopressin injections labelled “store in a cool place”?",
-    options: ["They are unstable at room temperature", "They are explosive", "They are insoluble", "They are too cheap"],
-    answer: 0,
-    explanation: "Drugs particularly unstable at room temperature need cool storage."
-  }
-];
-
-let current = 0;
-let score = 0;
-const app = document.getElementById("app");
-
-function showQuestion() {
-  const q = questions[current];
-  app.innerHTML = "<h2>" + q.q + "</h2>"
-  const choices = q.options.map(function (text, i) {
-    return { text: text, correct: i === q.answer };
-  });
-
-  choices.sort(function () { return Math.random() - 0.5; });
-
-  choices.forEach(function (choice) {
-    const btn = document.createElement("button");
-    btn.textContent = choice.text;
-    btn.onclick = function () { checkAnswer(choice); };
-    app.appendChild(btn);
-  });
-}
-
-function checkAnswer(choice) {
-  const q = questions[current];
-  let msg;
-  if (choice.correct) {
-    score++;
-    msg = "Correct!";
-  } else {
-    msg = "Wrong. Answer: " + q.options[q.answer];
-  }
-
-  const result = document.createElement("p");
-  result.textContent = msg + " " + q.explanation;
-  app.appendChild(result);
-
-  const next = document.createElement("button");
-  next.textContent = "Next";
-  next.onclick = function () {
-    current++;
-    if (current < questions.length) {
-      showQuestion();
-    } else {
-      app.innerHTML = "<h2>Score: " + score + " / " + questions.length + "</h2>";
-    }
-  };
-  app.appendChild(next);
-}
-  questions.sort(function () { return Math.random() - 0.5; })
-showQuestion();
-function showTab(name) {
-  document.getElementById("app").style.display = name === "quiz" ? "block" : "none";
-  document.getElementById("notes").style.display = name === "notes" ? "block" : "none";
-}
-  </script>
-</body>
+    </body>    
+    <script src="script.js"></script>
+      
 </html>
