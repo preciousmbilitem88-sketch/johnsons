@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: black;
+    color:gold;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #d4a85a;
+    font-size: 1.8rem;
+    font-style: italic;
+}
+.logo img {
+    height:45px;
+    width:auto;
+}
+nav a {
+    color:#fff;
+    text-decoration: none;
+    margin:0 15px;
+}
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px
+}
+.account {
+    position: relative;
+}
+.account-btn {
+    background: transparent;
+    border: 2px solid #d4a85a;
+    color: #d4a85a;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+.dropdown {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 52px;
+    background: #fff;
+    border-radius: 8px;
+    min-width: 140px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    overflow: hidden;
+}
+.dropdown a{
+    display:block;
+    padding: 12px 16px;
+    color: #0a1128;
+    text-decoration: none;
+}
+.dropdown a:hover {
+    background: #d4a85a;
+}
+.hero {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 30px 40px;
+}
+.hero-text {
+    flex: 1;
+    padding-top: 40px;
+}
+.tagline {
+    color: #d4a85a;
+    letter-spacing: 4px;
+    font-size: 1.2rem;
+}
+.hero h1 {
+    font-size: 6rem;
+    color: #d4a85a;
+    margin: 10px 0;
+}
+.sub {
+    max-width: 600px;
+    font-size: 1.4rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+.hero-btn {
+    display: inline-block;
+    background: #d4a85a;
+    color: #0a1128;
+    padding: 12px 24px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.hero-image {
+    flex: 0 0 auto;
+}
+.hero-image img{
+    display: block;
+    width: 300px;
+    max-width: none;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 12px;
+}
