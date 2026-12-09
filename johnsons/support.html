@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Support|Élan Bistro</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="container">
+            <a href="#" class="logo">
+                <img src="logo.jfif.jfif" alt="Élan Bistro logo">
+                <span>Élan Bistro</span>
+            </a>
+            <nav>
+                <ul class="navigation">
+                    <li class="list-item"><a href="index.html">Home</a></li>
+                    <li class="list-item"><a href="menu.html">Menu</a></li>
+                    <li class="list-item"><a href="reservations.html">Reservations</a></li>
+                    <li class="list-item"><a href="support.html">Support</a></li>
+                </ul>
+            </nav>
+                <div class="header-right">
+                    <div class="account">
+                      <button class="account-btn" id="accountBtn">👤</button>
+                      <div class="dropdown" id="dropdown">
+                         <a href="location.html">Location</a>
+                         <a href="cart.html">Cart</a>
+                      </div>
+                    </div>  
+                </div>
+        </header>  
+        <main class="page">
+            <h1>Support</h1>
+            <p>Tell us about your experience.We read every message.</p>
+            <form class="support-form" id="supportForm">
+                <label for="s-name">Your Name</label>
+                <input type="text" id="s-name" required>
+
+                <label for="s-email">Email or phone</label>
+                <input type="text" id="s-email" required>
+
+                <label for="s-type">What is this about?</label>
+                <select id="s-type">
+                    <option>Complaint</option>
+                    <option>Rate a food</option>
+                    <option>Suggestion</option>
+                </select>
+
+                <label for="s-food">Food or Drink(optional)</label>
+                <input type="text" id="s-food" placeholder="e.g. Jollof rice and chicken">
+                
+                <label>Your rating</label>
+                <div class="stars" id="stars">
+                    <span data-value="1">⭐</span>
+                    <span data-value="2">⭐</span>
+                    <span data-value="3">⭐</span>
+                    <span data-value="4">⭐</span>
+                    <span data-value="5">⭐</span>
+                </div>
+                
+                <label for="s-message">Your message</label>
+                <textarea id="s-message" rows="6" required></textarea>
+                <button type="submit">SEND</button>
+            </form>
+            <p id="supportConfirmation" class="confirmation"></p>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>

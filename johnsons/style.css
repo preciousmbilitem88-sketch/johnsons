@@ -54,7 +54,7 @@ li {
 
 .container {
     margin: 0 auto;
-    max-width: 2000px;
+    max-width: 3000px;
 }
 
 .navigation {
@@ -106,6 +106,9 @@ li {
 
 .dropdown a:hover {
     background: #d4a85a;
+}
+.dropdown.show {
+    display: block;
 }
 
 .hero {
@@ -220,7 +223,7 @@ li {
     grid-template-columns: 1fr 1fr;
     gap: 3rem;
     margin: 0 auto;
-    max-width: 1800px;
+    max-width: 2500px;
     margin-bottom: 80px;
 }
 
@@ -281,4 +284,87 @@ footer {
 .footer-text {
     text-align: center;
     display: block;
+}
+.page {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 60px 40px;
+    text-align: center;
+}
+.page h1 {
+    color: #d4a85a;
+    margin-bottom: 20px;
+}
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+    margin-top: 40px;
+}
+.booking-form label {
+    color: #d4a85a;
+}
+.booking-form input,
+.booking-form select {
+    padding: 12px;
+    border-radius: 10px;
+    border: 5px solid #d4a85a;
+    font-size: 2rem;
+}
+.booking-form button {
+    margin-top: 15px;
+    background: #d4a85a;
+    color: #0a1128;
+    padding: 14px;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 2.3rem;
+    cursor: pointer;
+}
+.confirmation {
+    margin-top: 20px;
+    color: #d4a85a;
+    font-size: 1.5rem;
+}
+.support-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+    margin-top: 60px;
+}
+.support-form label {
+    color: #d4a85a;
+}
+.support-form input,
+.support-form select,
+.support-form textarea {
+    padding: 15px;
+    border-radius: 13px;
+    border: 1px solid #d4a85a;
+    font-size: 2rem;
+    letter-spacing: 3px;
+    font-family: inherit;
+}
+.support-form button {
+    margin-top: 15px;
+    background: #d4a85a;
+    color: #0a1128;
+    padding: 10px;
+    border-radius: 30px;
+    font-weight: bold;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+}
+.stars span {
+    font-size: 3rem;
+    color: #555;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+.stars span.active {
+    color: #d4a85a;
 }
