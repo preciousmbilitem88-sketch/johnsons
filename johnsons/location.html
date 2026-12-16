@@ -32,7 +32,38 @@
         </header>  
         <main class="page">
             <h1>Location</h1>
-        </main>
+            <p>Visit us at our locations</p>
+
+            <div class="locations">
+                <div class="location-card">
+                    <h3>Location 1</h3>
+                    <p>30 stadium road,Inside Atrium Event Center</p>
+                    <p>📞+234 091 000 0000</p>
+                    <a href="https://www.google.com.maps.search/api=1query=28+Stadium+Road+Port+Harcout" target="_blank" class="direction-btn">Get Directions</a>
+                </div>
+            </div>
+            <div class="delivery-box">
+                <h2>Ordering for delivery?</h2>
+                <p>Tell us where to bring your food.</p>
+        
+                <form class="delivery-form" id="deliveryForm">
+                    <label for="d-name">Your name</label>
+                    <input type="text" id="d-name" required>
+
+                    <label for="d-phone">Phone number</label>
+                    <input type="tel" id="d-phone" required>
+
+                    <label for="d-address">Delivery address</label>
+                    <input type="text" id="d-address" placeholder="Street, area, city" required>
+
+                    <label for="d-landmark">Nearest landmark</label>
+                    <input type="text" id="d-landmark">
+
+                    <button type="submit">SAVE MY LOCATION</button>
+                </form>
+                <p id="deliveryConfirmation" class="confirmation"></p>
+            </div>
+            </main>
         <script src="script.js"></script>
     </body>
 </html>
